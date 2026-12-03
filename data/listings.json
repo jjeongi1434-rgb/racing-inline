@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:11:55+09:00",
+  "updated": "2026-12-03T07:11:57+09:00",
   "items": [
     {
       "brand": "",
@@ -913,6 +913,24 @@
       "note": "카본 프레임 4륜 스피드용. 판매자: 230 신는 아이가 잘 신음, 상태 아주 좋음 (부츠 표기는 244로 보인다고 함)",
       "found": "2026-12-03T01:13:15+09:00",
       "image": "https://img.kr.gcp-karroter.net/origin/article/202612/e2243bd8-4a06-413e-968c-d0b04f751586.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
+    },
+    {
+      "id": "daangn-jwcdo6j2zcza",
+      "site": "당근",
+      "title": "선수용 스피드 레이싱 인라인 풀세트",
+      "url": "https://www.daangn.com/kr/buy-sell/jwcdo6j2zcza/",
+      "size": "220~230",
+      "sizes": [
+        220,
+        225,
+        230
+      ],
+      "price": 150000,
+      "brand": "브랜드 미표기 (지정 브랜드 아님)",
+      "status": "good",
+      "note": "카본 레이싱 풀세트+헬멧·보호대·가방. 사용감 있음, 기능 문제 없음 (사진 확인 권장)",
+      "found": "2026-12-03T07:11:57+09:00",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/96252211-a334-4eff-b35c-ced9a38f464a.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
     }
   ]
 }
