@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:11:57+09:00",
+  "updated": "2026-12-04T13:01:53+09:00",
   "items": [
     {
       "brand": "",
@@ -931,6 +931,40 @@
       "note": "카본 레이싱 풀세트+헬멧·보호대·가방. 사용감 있음, 기능 문제 없음 (사진 확인 권장)",
       "found": "2026-12-03T07:11:57+09:00",
       "image": "https://img.kr.gcp-karroter.net/origin/article/202612/96252211-a334-4eff-b35c-ced9a38f464a.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
+    },
+    {
+      "id": "cafe-BrB2-27399",
+      "site": "인라인파크",
+      "title": "솔베인 225 이즈프레임3륜",
+      "url": "https://m.cafe.daum.net/inline4989/BrB2/27399",
+      "size": "225",
+      "sizes": [
+        225
+      ],
+      "price": null,
+      "brand": "솔베인",
+      "status": "cafe",
+      "note": "제목만 확인(본문 준회원 이상), 상태는 직접 확인 필요 · 레이싱 세트 게시판",
+      "posted": "2026-12-03",
+      "found": "2026-12-04T13:01:53+09:00",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/0e940c56e342e835036e4c799af0ba3bc71c2c2b"
+    },
+    {
+      "id": "cafe-Lev4-29413",
+      "site": "인라인파크",
+      "title": "시티런 엘리트(230mm)팝니다",
+      "url": "https://m.cafe.daum.net/inline4989/Lev4/29413",
+      "size": "230",
+      "sizes": [
+        230
+      ],
+      "price": null,
+      "brand": "시티런",
+      "status": "cafe",
+      "note": "제목만 확인(본문 준회원 이상), 상태는 직접 확인 필요 · 레이싱 부츠 게시판",
+      "posted": "2026-12-03",
+      "found": "2026-12-04T13:01:53+09:00",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/c7bce5e91ece411fd064b0acf455b6860da017bd"
     }
   ]
 }
