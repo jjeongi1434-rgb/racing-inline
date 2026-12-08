@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:12:41+09:00",
+  "updated": "2026-12-08T21:09:53+09:00",
   "items": [
     {
       "brand": "",
@@ -997,6 +997,23 @@
       "note": "거래완료 + 야외에서 1년 타서 사용감 많음",
       "found": "2026-12-05T17:45:00+09:00",
       "image": "https://img.kr.gcp-karroter.net/origin/article/202503/17422770029534a033a076808a3133d5bc431a3f6014ff8e2876bf9b6784542914c3770ec85910.jpg?f=webp&q=95&s=300x300&service=webapp&t=crop"
+    },
+    {
+      "id": "cafe-BrB2-27400",
+      "site": "인라인파크",
+      "title": "솔베인 230사이즈 세트 팝니다.",
+      "url": "https://m.cafe.daum.net/inline4989/BrB2/27400",
+      "size": "230",
+      "sizes": [
+        230
+      ],
+      "price": null,
+      "brand": "솔베인",
+      "status": "cafe",
+      "note": "제목만 확인(본문은 카페 회원 전용), 상태·가격 직접 확인 필요",
+      "posted": "26.12.07",
+      "found": "2026-12-08T21:09:53+09:00",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/68725f83f6242c93d6287dc02af049da13f1a679"
     }
   ]
 }
