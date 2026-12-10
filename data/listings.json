@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:03:19+09:00",
+  "updated": "2026-12-10T10:00:00+09:00",
   "items": [
     {
       "brand": "",
@@ -1014,6 +1014,22 @@
       "posted": "26.12.07",
       "found": "2026-12-08T21:09:53+09:00",
       "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/68725f83f6242c93d6287dc02af049da13f1a679"
+    },
+    {
+      "id": "daangn-pdpbvenpgqrf",
+      "site": "당근",
+      "title": "솔베인 드림 레이싱 인라인 스케이트 230mm",
+      "url": "https://www.daangn.com/kr/buy-sell/x-pdpbvenpgqrf/",
+      "size": "230",
+      "sizes": [
+        230
+      ],
+      "price": 150000,
+      "brand": "솔베인",
+      "status": "bad",
+      "note": "거래완료 — 상태 양호·열성형 이력 없음이었으나 이미 판매됨",
+      "found": "2026-12-10T10:00:00+09:00",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202603/0244d3a2ada380dac7dbfe8c754f2c5791c39a0eee8945d73be5bb691042d7a3_0.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
     }
   ]
 }
