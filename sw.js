@@ -1,5 +1,5 @@
 // 앱 화면은 캐시해 두고, 매물 데이터는 항상 새로 받아오되 오프라인이면 마지막 데이터를 보여준다.
-const CACHE = "rib-v3";
+const CACHE = "rib-v4";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
