@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:58:00+09:00",
+  "updated": "2026-12-13T11:55:00+09:00",
   "items": [
     {
       "brand": "",
@@ -1030,6 +1030,23 @@
       "note": "거래완료 — 상태 양호·열성형 이력 없음이었으나 이미 판매됨",
       "found": "2026-12-10T10:00:00+09:00",
       "image": "https://img.kr.gcp-karroter.net/origin/article/202603/0244d3a2ada380dac7dbfe8c754f2c5791c39a0eee8945d73be5bb691042d7a3_0.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
+    },
+    {
+      "id": "cafe-BrB2-27406",
+      "site": "인라인파크",
+      "title": "씨티런 챔피언 레이싱 부츠 225mm",
+      "url": "https://m.cafe.daum.net/inline4989/BrB2/27406",
+      "size": "225",
+      "sizes": [
+        225
+      ],
+      "price": null,
+      "brand": "시티런",
+      "status": "cafe",
+      "note": "제목만 확인(본문 준회원 이상), 상태·가격은 직접 확인 필요 · 레이싱 세트 게시판",
+      "posted": "26.12.12",
+      "found": "2026-12-13T11:55:00+09:00",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/2dd996a56000659e0f9bdb6ba9096ae6c113340e"
     }
   ]
 }
