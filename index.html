@@ -16,42 +16,50 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
-/* Layout: one phone-first column — a sticky lane-striped filter bar over a stack of listing rows */
+/* Layout: phone-first column. First visit shows a 3-step setup sheet (sites → sizes → brands);
+   after that a sticky lane-striped filter bar sits over the listing rows. */
 :root{
   --bg:#f3f5f8; --surface:#ffffff; --fg:#141a24; --muted:#5d6878; --line:#dde2ea;
-  --accent:#1f4fd6; --accent-ink:#ffffff; --lane:#f2b705;
+  --accent:#1f4fd6; --accent-ink:#ffffff; --accent-soft:#e6edff; --lane:#f2b705;
   --good:#127a46; --good-bg:#e3f4ea; --warn:#9a5b00; --warn-bg:#fdf0d6;
   --cafe:#5b3fb8; --cafe-bg:#ece7fb; --bad:#a3303a; --bad-bg:#f9e4e6;
+  --shadow:0 18px 50px rgba(20,26,36,.18);
   --font-display:"Black Han Sans","IBM Plex Sans KR",system-ui,sans-serif;
   --font-body:"IBM Plex Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   --font-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0e131b; --surface:#161d28; --fg:#e8edf4; --muted:#97a3b4; --line:#273142;
-  --accent:#6f95ff; --accent-ink:#0b1020; --lane:#f2c230;
+  --accent:#6f95ff; --accent-ink:#0b1020; --accent-soft:#1b2747; --lane:#f2c230;
   --good:#5fd394; --good-bg:#14301f; --warn:#f1b955; --warn-bg:#33270f;
-  --cafe:#b5a2ff; --cafe-bg:#251d42; --bad:#f08a93; --bad-bg:#3a1a1e; color-scheme:dark}}
+  --cafe:#b5a2ff; --cafe-bg:#251d42; --bad:#f08a93; --bad-bg:#3a1a1e; --shadow:0 18px 50px rgba(0,0,0,.5); color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0e131b; --surface:#161d28; --fg:#e8edf4; --muted:#97a3b4; --line:#273142;
-  --accent:#6f95ff; --accent-ink:#0b1020; --lane:#f2c230;
+  --accent:#6f95ff; --accent-ink:#0b1020; --accent-soft:#1b2747; --lane:#f2c230;
   --good:#5fd394; --good-bg:#14301f; --warn:#f1b955; --warn-bg:#33270f;
-  --cafe:#b5a2ff; --cafe-bg:#251d42; --bad:#f08a93; --bad-bg:#3a1a1e; color-scheme:dark}
+  --cafe:#b5a2ff; --cafe-bg:#251d42; --bad:#f08a93; --bad-bg:#3a1a1e; --shadow:0 18px 50px rgba(0,0,0,.5); color-scheme:dark}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:15px;line-height:1.5}
 .wrap{max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
+header{display:flex;gap:12px;align-items:flex-start}
+header .htxt{flex:1;min-width:0}
 header h1{font-family:var(--font-display);font-weight:400;font-size:28px;letter-spacing:.01em;margin:0;text-wrap:balance}
-header p{margin:4px 0 0;color:var(--muted);font-size:13px}
+header p{margin:4px 0 0;color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.gear{flex:none;font:inherit;font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:7px 12px;cursor:pointer;display:flex;gap:6px;align-items:center}
+.gear svg{width:16px;height:16px}
 .lane{height:6px;margin:14px 0 0;background:repeating-linear-gradient(90deg,var(--lane) 0 28px,transparent 28px 44px);border-radius:3px;opacity:.9}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
 .bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:12px 10px;display:flex;flex-direction:column;gap:8px;border-bottom:1px solid var(--line)}
 .row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .chip{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:6px 12px;cursor:pointer;font-variant-numeric:tabular-nums}
 .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.chip:focus-visible,.btn:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.chip:focus-visible,.btn:focus-visible,a:focus-visible,.gear:focus-visible,.opt:has(input:focus-visible),.big:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .chip .n{opacity:.7;font-weight:500;margin-left:3px}
 .toggle{margin-left:auto;font-size:12px;color:var(--muted);display:flex;gap:6px;align-items:center}
-.status{font-size:12px;color:var(--muted);min-height:18px;margin:10px 0 0}
+.extra{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:12px;font-size:12px;color:var(--muted)}
+.extra a{font-size:12px;font-weight:600;color:var(--accent);text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 10px}
+.status{font-size:12px;color:var(--muted);min-height:18px;margin:10px 0 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .list{display:flex;flex-direction:column;gap:10px;margin-top:10px}
 .item{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;gap:12px;align-items:flex-start}
 .thumb{flex:0 0 88px;width:88px;height:88px;border-radius:10px;overflow:hidden;background:var(--line);display:grid;place-items:center;color:var(--muted);font-size:11px;text-align:center}
@@ -74,21 +82,67 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .acts{display:flex;gap:4px}
 .btn{font:inherit;font-size:12px;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:8px;padding:4px 8px;cursor:pointer}
 .btn[aria-pressed="true"]{color:var(--lane);border-color:var(--lane)}
+.refresh{margin-left:auto}
 .empty{background:var(--surface);border:1px dashed var(--line);border-radius:12px;padding:24px 18px;color:var(--muted);text-align:center}
 footer{margin-top:24px;font-size:12px;color:var(--muted)}
+
+/* Setup sheet */
+.sheet{position:fixed;inset:0;z-index:50;background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden]{display:none}
+.panel{width:100%;max-width:560px;max-height:100dvh;overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:22px 22px 0 0;box-shadow:var(--shadow);
+  padding:22px max(18px,env(safe-area-inset-left,0px)) calc(18px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:14px}
+@media (min-width:600px){.sheet{align-items:center}.panel{border-radius:22px;max-height:calc(100dvh - 40px)}}
+.steps{display:flex;gap:6px}
+.steps i{flex:1;height:5px;border-radius:3px;background:var(--line)}
+.steps i.on{background:var(--lane)}
+.kicker{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.04em}
+.panel h2{font-family:var(--font-display);font-weight:400;font-size:24px;margin:0;line-height:1.25;text-wrap:balance}
+.panel .lead{margin:0;color:var(--muted);font-size:14px}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.opts.sizes{grid-template-columns:repeat(auto-fill,minmax(76px,1fr))}
+.opt{position:relative;display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;cursor:pointer;background:var(--surface);font-weight:600;font-size:14px;min-height:48px}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt .box{flex:none;width:20px;height:20px;border-radius:6px;border:1.5px solid var(--line);display:grid;place-items:center;background:var(--bg)}
+.opt .box svg{width:13px;height:13px;opacity:0;color:var(--accent-ink)}
+.opt:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+.opt:has(input:checked) .box{background:var(--accent);border-color:var(--accent)}
+.opt:has(input:checked) .box svg{opacity:1}
+.opt small{display:block;font-weight:500;font-size:12px;color:var(--muted)}
+.opts.sizes .opt{justify-content:center;font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.opts.sizes .opt .box{display:none}
+.quick{display:flex;gap:6px;flex-wrap:wrap}
+.linkbtn{font:inherit;font-size:13px;font-weight:600;color:var(--accent);background:none;border:none;padding:4px 0;cursor:pointer}
+.custom{display:flex;flex-direction:column;gap:8px;border:1px dashed var(--line);border-radius:12px;padding:12px}
+.custom h3{margin:0;font-size:14px}
+.custom p{margin:0;font-size:12px;color:var(--muted)}
+.field{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:var(--muted)}
+.field input{font:inherit;font-size:15px;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+.field input:focus{outline:2px solid var(--accent);outline-offset:0;border-color:transparent}
+.clist{display:flex;flex-direction:column;gap:6px}
+.citem{display:flex;gap:8px;align-items:center;background:var(--bg);border-radius:10px;padding:8px 10px;font-size:13px}
+.citem b{flex:none}
+.citem span{flex:1;min-width:0;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.err{color:var(--bad);font-size:12px;min-height:16px;margin:0}
+.nav{display:flex;gap:8px;margin-top:4px;position:sticky;bottom:0;background:var(--surface);padding-top:8px}
+.big{flex:1;font:inherit;font-size:15px;font-weight:700;border-radius:12px;padding:13px 16px;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
+.big.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.big:disabled{opacity:.45;cursor:not-allowed}
+.big.back{flex:0 0 auto}
 @media (max-width:520px){.body{grid-template-columns:1fr}.side{flex-direction:row;align-items:center;justify-content:space-between}.thumb{flex-basis:76px;width:76px;height:76px}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
-.refresh{margin-left:auto}
-.status{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+@media (prefers-reduced-motion:no-preference){.panel{animation:up .28s ease-out}@keyframes up{from{transform:translateY(24px);opacity:0}}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>레이싱 인라인 매물판</h1>
-    <p>220 · 225 · 230mm · 시티런 · S부츠 · 솔베인 · 센텀 · 당근 / 중고나라 / 인라인파크</p>
-    <div class="lane" aria-hidden="true"></div>
+    <div class="htxt">
+      <h1>레이싱 인라인 매물판</h1>
+      <p id="summary">중고 레이싱(스피드) 인라인화 · 당근 / 중고나라 / 인라인파크</p>
+    </div>
+    <button class="gear" id="openSetup" type="button" aria-label="내 조건 설정"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>내 조건</button>
   </header>
+  <div class="lane" aria-hidden="true"></div>
+  <div class="extra" id="extra" hidden></div>
 
   <div class="bar">
     <div class="row" id="sizeRow" role="group" aria-label="사이즈"></div>
@@ -101,40 +155,109 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
 
   <div class="status"><span id="status">매물 불러오는 중…</span><button class="btn refresh" id="refresh" type="button">새로고침</button></div>
   <div class="list" id="list">
-    <div class="empty">자동 검색이 찾은 매물이 여기에 쌓여요. 2시간마다(8시~22시) 새 매물이 추가됩니다.</div>
+    <div class="empty">자동 검색이 찾은 매물이 여기에 쌓여요.</div>
   </div>
 
-  <footer>매물 제목을 누르면 당근·중고나라·카페 글이 열려요. 인라인파크 글 본문은 카페 준회원 이상만 볼 수 있어요. ★와 숨기기는 이 휴대폰에만 저장되고, 숨긴 매물은 새 검색 뒤에도 다시 나오지 않아요. 모든 기기에서 아예 빼려면 claude.ai 매물판에서 숨기기를 눌러 주세요. 가격·판매 상태가 바뀌면 알림을 받고 싶은 매물은 claude.ai 매물판에서 ★를 눌러 주세요.</footer>
+  <footer>매물은 2시간마다(8시~22시) 자동으로 모아요. 거래가 끝난 매물(판매완료·삭제)은 목록에서 자동으로 빠져요. 제목을 누르면 원래 글이 열려요. 인라인파크 글 본문은 카페 준회원 이상만 볼 수 있어요. 내 조건, ★, 숨기기는 이 휴대폰에만 저장돼요.</footer>
+</div>
+
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="stepTitle">
+  <div class="panel" id="panel"></div>
 </div>
 
 <script>
 (function(){
-  const SIZES=["전체","220","225","230"];
+  const CHECK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  const SITES=[
+    {key:"당근",name:"당근",desc:"daangn.com"},
+    {key:"중고나라",name:"중고나라",desc:"web.joongna.com"},
+    {key:"인라인파크",name:"인라인파크",desc:"다음카페 INLINE PARK"}
+  ];
+  const SUGGEST=[
+    {name:"번개장터",url:"https://m.bunjang.co.kr/search/products?q="+encodeURIComponent("레이싱 인라인")}
+  ];
+  const ALL_SIZES=[200,205,210,215,220,225,230,235,240,245,250];
+  const BRANDS=[
+    {key:"시티런",re:/시티런|씨티런|city\s*-?run/i},
+    {key:"S부츠",re:/s\s*-?부츠|에스부츠|s\s*-?boots?/i},
+    {key:"솔베인",re:/솔베인|solbain/i},
+    {key:"센텀",re:/센텀|centum/i},
+    {key:"심몬스",re:/심몬스|시몬스|simmons/i},
+    {key:"본트",re:/본트|bont/i},
+    {key:"파워슬라이드",re:/파워\s*슬라이드|powerslide/i},
+    {key:"FX4",re:/fx\s*-?4/i},
+    {key:"CIS",re:/\bcis/i}
+  ];
+  const OTHER="그 외 브랜드";
+  const GONE=/판매\s*완료|거래\s*완료|삭제됨|sold/i;
   const CATS=[["all","전체"],["good","추천"],["unknown","확인 필요"],["cafe","카페"],["bad","제외"]];
   const LABEL={good:"추천",unknown:"확인 필요",cafe:"카페 · 제목만",bad:"제외"};
-  const state={size:"전체",cat:"all",fav:false,showHidden:false,items:[],ready:false,marks:{}};
-  const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k)||"null")||d;}catch(e){return d;}};
+  const DEFAULT_SETUP={sites:SITES.map(s=>s.key),custom:[],sizes:[220,225,230],brands:BRANDS.map(b=>b.key).concat(OTHER)};
+
+  const load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k)||"null");return v==null?d:v;}catch(e){return d;}};
   const store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}};
-  Object.assign(state,load("rib-filters",{}));
-  state.marks=load("rib-marks",{});
   const $=id=>document.getElementById(id);
+  const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;};
 
-  function save(){store("rib-filters",{size:state.size,cat:state.cat,fav:state.fav,showHidden:state.showHidden});}
+  const state={size:"전체",cat:"all",fav:false,showHidden:false,items:[],ready:false,marks:load("rib-marks",{}),setup:load("rib-setup",null)};
+  Object.assign(state,load("rib-filters",{}));
+
+  // ---------- data helpers ----------
+  function brandsOf(it){
+    const hay=(it.brand||"")+" "+(it.title||"");
+    const hit=BRANDS.filter(b=>b.re.test(hay)).map(b=>b.key);
+    return hit.length?hit:[OTHER];
+  }
+  function sizesOf(it){
+    const out=new Set((Array.isArray(it.sizes)?it.sizes:[]).map(Number));
+    const s=String(it.size||"");
+    const nums=(s.match(/\d{3}/g)||[]).map(Number).filter(n=>n>=150&&n<=300);
+    if(nums.length===2&&/[~\-–]/.test(s)&&nums[0]<nums[1]){for(let n=nums[0];n<=nums[1];n+=5)out.add(n);}
+    else nums.forEach(n=>out.add(n));
+    return [...out];
+  }
+  const isGone=it=>GONE.test(it.state||"")||/(판매|거래)\s*완료/.test(it.title||"")||/^\s*(판매|거래)\s*완료|이미 판매됨/.test(it.note||"");
   const mark=(it,f)=>!!(state.marks[it.id]||{})[f];
-  function matchSize(it){return state.size==="전체"||(it.sizes||[]).map(String).includes(state.size);}
-  function visible(it){return (state.showHidden||!mark(it,"hidden"))&&(!state.fav||mark(it,"fav"))&&matchSize(it);}
+  function inSetup(it){
+    const s=state.setup||DEFAULT_SETUP;
+    if(isGone(it))return false;
+    if(!s.sites.includes(it.site))return false;
+    if(!sizesOf(it).some(n=>s.sizes.includes(n)))return false;
+    if(!brandsOf(it).some(b=>s.brands.includes(b)))return false;
+    return true;
+  }
+  const matchSize=it=>state.size==="전체"||sizesOf(it).includes(Number(state.size));
+  const baseVisible=it=>inSetup(it)&&(state.showHidden||!mark(it,"hidden"))&&(!state.fav||mark(it,"fav"));
   function isNew(it){const t=Date.parse(it.found||"");return t&&Date.now()-t<36*3600e3;}
-  function won(n){return typeof n==="number"?n.toLocaleString("ko-KR")+"원":"가격 미표기";}
+  const won=n=>typeof n==="number"?n.toLocaleString("ko-KR")+"원":"가격 미표기";
+  function save(){store("rib-filters",{size:state.size,cat:state.cat,fav:state.fav,showHidden:state.showHidden});}
 
+  // ---------- header / extra links ----------
+  function summary(){
+    const s=state.setup||DEFAULT_SETUP;
+    const sizes=s.sizes.slice().sort((a,b)=>a-b).join(" · ");
+    const nb=s.brands.length===BRANDS.length+1?"모든 브랜드":s.brands.filter(b=>b!==OTHER).join(" · ")+(s.brands.includes(OTHER)?" 외":"");
+    $("summary").textContent=`${sizes}mm · ${nb||"브랜드 없음"} · ${s.sites.join(" / ")||"사이트 없음"}`;
+    const ex=$("extra");
+    if(s.custom.length){
+      ex.replaceChildren(el("span",null,"직접 보기:"),...s.custom.map(c=>{const a=el("a",null,c.name+" ↗");a.href=c.url;a.target="_blank";a.rel="noopener";return a;}));
+      ex.hidden=false;
+    }else ex.hidden=true;
+  }
+
+  // ---------- filter chips ----------
   function chips(){
-    const base=state.items.filter(it=>(state.showHidden||!mark(it,"hidden"))&&(!state.fav||mark(it,"fav")));
-    $("sizeRow").replaceChildren(...SIZES.map(s=>{const b=document.createElement("button");b.type="button";b.className="chip";b.setAttribute("aria-pressed",String(state.size===s));
-      const n=base.filter(it=>s==="전체"||(it.sizes||[]).map(String).includes(s)).filter(it=>state.cat==="all"||it.status===state.cat).length;
-      b.textContent=s==="전체"?"전체":s+"mm";const sp=document.createElement("span");sp.className="n";sp.textContent=n;b.append(sp);
-      b.onclick=()=>{state.size=s;save();render();};return b;}));
-    $("catRow").replaceChildren(...CATS.map(([k,l])=>{const b=document.createElement("button");b.type="button";b.className="chip";b.setAttribute("aria-pressed",String(state.cat===k));
+    const s=state.setup||DEFAULT_SETUP;
+    if(state.size!=="전체"&&!s.sizes.includes(Number(state.size)))state.size="전체";
+    const base=state.items.filter(baseVisible);
+    const sizeKeys=["전체"].concat(s.sizes.slice().sort((a,b)=>a-b).map(String));
+    $("sizeRow").replaceChildren(...sizeKeys.map(k=>{const b=el("button","chip");b.type="button";b.setAttribute("aria-pressed",String(state.size===k));
+      const n=base.filter(it=>k==="전체"||sizesOf(it).includes(Number(k))).filter(it=>state.cat==="all"||it.status===state.cat).length;
+      b.textContent=k==="전체"?"전체":k+"mm";b.append(el("span","n",n));
+      b.onclick=()=>{state.size=k;save();render();};return b;}));
+    $("catRow").replaceChildren(...CATS.map(([k,l])=>{const b=el("button","chip");b.type="button";b.setAttribute("aria-pressed",String(state.cat===k));
       const n=base.filter(matchSize).filter(it=>k==="all"||it.status===k).length;
-      b.textContent=l;const sp=document.createElement("span");sp.className="n";sp.textContent=n;b.append(sp);
+      b.textContent=l;b.append(el("span","n",n));
       b.onclick=()=>{state.cat=k;save();render();};return b;}));
     $("favOnly").setAttribute("aria-pressed",String(state.fav));
     $("showHidden").checked=state.showHidden;
@@ -144,45 +267,43 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
 
   function row(it){
     const hid=mark(it,"hidden"),fav=mark(it,"fav");
-    const el=document.createElement("article");el.className="item"+(hid?" is-hidden":"");
-    const main=document.createElement("div");main.className="main";
-    const meta=document.createElement("div");meta.className="meta";
-    const p=document.createElement("span");p.className="pill "+(LABEL[it.status]?it.status:"unknown");p.textContent=LABEL[it.status]||"확인 필요";meta.append(p);
-    if(isNew(it)){const n=document.createElement("span");n.className="pill new";n.textContent="NEW";meta.append(n);}
-    if(it.state&&it.state!=="판매중"){const s=document.createElement("span");s.className="pill bad";s.textContent=it.state;meta.append(s);}
-    const site=document.createElement("span");site.className="site";site.textContent=it.site||"";meta.append(site);
-    if(it.brand){const b=document.createElement("span");b.textContent="· "+it.brand;meta.append(b);}
-    if(it.posted){const d=document.createElement("span");d.textContent="· "+it.posted;meta.append(d);}
-    const a=document.createElement("a");a.className="title";a.target="_blank";a.rel="noopener";a.textContent=it.title||"(제목 없음)";
+    const art=el("article","item"+(hid?" is-hidden":""));
+    const main=el("div","main"),meta=el("div","meta");
+    meta.append(el("span","pill "+(LABEL[it.status]?it.status:"unknown"),LABEL[it.status]||"확인 필요"));
+    if(isNew(it))meta.append(el("span","pill new","NEW"));
+    if(it.state&&it.state!=="판매중")meta.append(el("span","pill bad",it.state));
+    meta.append(el("span","site",it.site||""));
+    const br=(it.brand||"").replace(/\s*\((?:[^)]*)?지정 브랜드 아님\)/,"").trim();
+    if(br)meta.append(el("span",null,"· "+br));
+    if(it.posted)meta.append(el("span",null,"· "+it.posted));
+    const a=el("a","title",it.title||"(제목 없음)");a.target="_blank";a.rel="noopener";
     if(/^https:\/\//.test(it.url||""))a.href=it.url;
     main.append(meta,a);
-    if(it.note){const n=document.createElement("p");n.className="note";n.textContent=it.note;main.append(n);}
-    const side=document.createElement("div");side.className="side";
-    const info=document.createElement("div");info.style.cssText="display:flex;flex-direction:column;align-items:flex-end";
-    const pr=document.createElement("div");pr.className="price";pr.textContent=won(it.price);
-    const sz=document.createElement("div");sz.className="size";sz.textContent=(it.size||"")+(it.size&&!/mm/.test(it.size)?"mm":"");
-    info.append(pr,sz);
-    const acts=document.createElement("div");acts.className="acts";
-    const f=document.createElement("button");f.type="button";f.className="btn";f.setAttribute("aria-pressed",String(fav));f.textContent=fav?"★ 관심":"☆ 관심";f.onclick=()=>toggle(it,"fav");
-    const h=document.createElement("button");h.type="button";h.className="btn";h.textContent=hid?"다시 보기":"숨기기";h.onclick=()=>toggle(it,"hidden");
+    if(it.note)main.append(el("p","note",it.note));
+    const side=el("div","side"),info=el("div");info.style.cssText="display:flex;flex-direction:column;align-items:flex-end";
+    info.append(el("div","price",won(it.price)),el("div","size",(it.size||"")+(it.size&&!/mm/.test(it.size)?"mm":"")));
+    const acts=el("div","acts");
+    const f=el("button","btn",fav?"★ 관심":"☆ 관심");f.type="button";f.setAttribute("aria-pressed",String(fav));f.onclick=()=>toggle(it,"fav");
+    const h=el("button","btn",hid?"다시 보기":"숨기기");h.type="button";h.onclick=()=>toggle(it,"hidden");
     acts.append(f,h);side.append(info,acts);
-    const th=document.createElement("a");th.className="thumb";th.target="_blank";th.rel="noopener";th.setAttribute("aria-hidden","true");th.tabIndex=-1;
+    const th=el("a","thumb");th.target="_blank";th.rel="noopener";th.setAttribute("aria-hidden","true");th.tabIndex=-1;
     if(a.href)th.href=a.href;
     const noPic=()=>{th.replaceChildren();th.textContent="사진 없음";};
-    if(/^https:\/\//.test(it.image||"")){const im=document.createElement("img");im.src=it.image;im.alt="";im.loading="lazy";im.decoding="async";im.referrerPolicy="no-referrer";im.onerror=noPic;th.append(im);}else noPic();
-    const body=document.createElement("div");body.className="body";body.append(main,side);
-    el.append(th,body);return el;
+    if(/^https:\/\//.test(it.image||"")){const im=el("img");im.src=it.image;im.alt="";im.loading="lazy";im.decoding="async";im.referrerPolicy="no-referrer";im.onerror=noPic;th.append(im);}else noPic();
+    const body=el("div","body");body.append(main,side);
+    art.append(th,body);return art;
   }
 
   function render(){
-    chips();
+    summary();chips();
     if(!state.ready)return;
     const order={good:0,unknown:1,cafe:2,bad:3};
-    const list=state.items.filter(visible).filter(it=>state.cat==="all"||it.status===state.cat)
+    const list=state.items.filter(baseVisible).filter(matchSize).filter(it=>state.cat==="all"||it.status===state.cat)
       .sort((a,b)=>(Date.parse(b.found||0)||0)-(Date.parse(a.found||0)||0)||(order[a.status]??9)-(order[b.status]??9));
-    if(!list.length){const e=document.createElement("div");e.className="empty";
-      e.textContent=state.items.length?"이 조건에 맞는 매물이 아직 없어요. 다른 사이즈나 분류를 눌러 보세요.":"아직 저장된 매물이 없어요. 다음 자동 검색 후에 채워져요.";
-      $("list").replaceChildren(e);return;}
+    if(!list.length){
+      const e=el("div","empty",state.items.length?"내 조건에 맞는 매물이 아직 없어요. 오른쪽 위 ‘내 조건’에서 사이즈나 브랜드를 넓혀 보세요.":"아직 저장된 매물이 없어요. 다음 자동 검색 후에 채워져요.");
+      $("list").replaceChildren(e);return;
+    }
     $("list").replaceChildren(...list.map(row));
   }
 
@@ -193,20 +314,108 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
       if(!r.ok)throw new Error(r.status);
       const j=await r.json();
       state.items=Array.isArray(j.items)?j.items:[];state.ready=true;
-      const nNew=state.items.filter(i=>isNew(i)&&!mark(i,"hidden")&&i.status!=="bad").length;
+      const mine=state.items.filter(inSetup);
+      const nNew=mine.filter(i=>isNew(i)&&!mark(i,"hidden")&&i.status!=="bad").length;
       const up=Date.parse(j.updated||"");
-      $("status").textContent=`매물 ${state.items.length}개`+(nNew?` · 새 매물 ${nNew}개`:"")+(up?` · 마지막 검색 ${new Date(up).toLocaleString("ko-KR",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})}`:"");
+      $("status").textContent=`내 조건 매물 ${mine.length}개`+(nNew?` · 새 매물 ${nNew}개`:"")+(up?` · 마지막 검색 ${new Date(up).toLocaleString("ko-KR",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})}`:"");
     }catch(e){
       $("status").textContent="매물을 불러오지 못했어요. 인터넷 연결을 확인하고 새로고침을 눌러 주세요.";
     }
     render();
   }
 
+  // ---------- setup sheet ----------
+  let draft=null,step=0,lastFocus=null;
+  const STEPS=[
+    {kicker:"1 / 3 · 사이트",title:"어디에서 찾을까요?",lead:"기본 사이트 세 곳은 자동으로 검색해서 매물을 모아 와요. 다른 사이트는 주소를 넣으면 ‘직접 보기’ 버튼으로 바로 열 수 있어요."},
+    {kicker:"2 / 3 · 사이즈",title:"필요한 사이즈를 골라 주세요",lead:"여러 개 고를 수 있어요. 215-225처럼 범위로 올라온 매물은 고른 사이즈가 들어 있으면 보여 줘요."},
+    {kicker:"3 / 3 · 브랜드",title:"어떤 브랜드를 볼까요?",lead:"레이싱 인라인 브랜드만 모았어요. 체크한 브랜드의 매물만 목록에 나와요."}
+  ];
+  function optBox(type,name,value,checked,label,small){
+    const l=el("label","opt");const i=el("input");i.type=type;i.name=name;i.value=value;i.checked=checked;
+    const box=el("span","box");box.innerHTML=CHECK;
+    const t=el("span");t.textContent=label;if(small)t.append(el("small",null,small));
+    l.append(i,box,t);return [l,i];
+  }
+  function normUrl(u){
+    u=(u||"").trim();if(!u)return null;
+    if(!/^https?:\/\//i.test(u))u="https://"+u;
+    try{const x=new URL(u);if(!/^https?:$/.test(x.protocol)||!x.hostname.includes("."))return null;return x.href;}catch(e){return null;}
+  }
+  function drawSheet(){
+    const p=$("panel");p.replaceChildren();
+    const st=STEPS[step];
+    const steps=el("div","steps");for(let k=0;k<3;k++){const i=el("i");if(k<=step)i.className="on";steps.append(i);}
+    const h=el("h2",null,st.title);h.id="stepTitle";
+    p.append(steps,el("div","kicker",st.kicker),h,el("p","lead",st.lead));
+    let valid=()=>true;
+    if(step===0){
+      const g=el("div","opts");
+      SITES.forEach(s=>{const [l,i]=optBox("checkbox","site",s.key,draft.sites.includes(s.key),s.name,s.desc);
+        i.onchange=()=>{draft.sites=i.checked?[...new Set(draft.sites.concat(s.key))]:draft.sites.filter(x=>x!==s.key);upd();};g.append(l);});
+      p.append(g);
+      const box=el("div","custom");
+      box.append(el("h3",null,"다른 사이트 추가"),el("p",null,"검색 결과 페이지 주소를 붙여 넣으면 좋아요. 이 사이트는 자동으로 모으지는 않고, 위쪽 ‘직접 보기’ 버튼으로 열려요."));
+      const list=el("div","clist");
+      const drawList=()=>{list.replaceChildren(...draft.custom.map((c,ix)=>{const r=el("div","citem");r.append(el("b",null,c.name),el("span",null,c.url));
+        const x=el("button","btn","삭제");x.type="button";x.setAttribute("aria-label",c.name+" 삭제");x.onclick=()=>{draft.custom.splice(ix,1);drawList();};r.append(x);return r;}));};
+      drawList();
+      const f1=el("label","field","사이트 이름");const n=el("input");n.placeholder="예: 번개장터";n.maxLength=20;f1.append(n);
+      const f2=el("label","field","주소");const u=el("input");u.type="url";u.inputMode="url";u.placeholder="https://...";u.autocapitalize="off";u.spellcheck=false;f2.append(u);
+      const err=el("p","err");err.setAttribute("aria-live","polite");
+      const add=el("button","big","추가하기");add.type="button";
+      add.onclick=()=>{const url=normUrl(u.value);const name=n.value.trim()||(url?new URL(url).hostname.replace(/^www\.|^m\./,""):"");
+        if(!url){err.textContent="주소를 확인해 주세요. 예: https://m.bunjang.co.kr";return;}
+        if(draft.custom.length>=8){err.textContent="다른 사이트는 8개까지 넣을 수 있어요.";return;}
+        draft.custom.push({name,url});n.value="";u.value="";err.textContent="";drawList();};
+      const quick=el("div","quick");
+      SUGGEST.forEach(s=>{const b=el("button","linkbtn","+ "+s.name+" 추천 주소 넣기");b.type="button";b.onclick=()=>{if(!draft.custom.some(c=>c.url===s.url)){draft.custom.push({...s});drawList();}};quick.append(b);});
+      box.append(list,f1,f2,err,add,quick);p.append(box);
+      valid=()=>draft.sites.length>0||draft.custom.length>0;
+    }else if(step===1){
+      const g=el("div","opts sizes");
+      ALL_SIZES.forEach(n=>{const [l,i]=optBox("checkbox","size",n,draft.sizes.includes(n),String(n));
+        i.onchange=()=>{draft.sizes=i.checked?[...new Set(draft.sizes.concat(n))]:draft.sizes.filter(x=>x!==n);upd();};g.append(l);});
+      p.append(g);
+      valid=()=>draft.sizes.length>0;
+    }else{
+      const g=el("div","opts");
+      const all=BRANDS.map(b=>b.key).concat(OTHER);
+      const toggleAll=el("button","linkbtn");toggleAll.type="button";
+      const sync=()=>{toggleAll.textContent=draft.brands.length===all.length?"모두 해제":"모두 선택";};
+      const inputs=[];
+      all.forEach(k=>{const [l,i]=optBox("checkbox","brand",k,draft.brands.includes(k),k,k===OTHER?"표시된 브랜드 말고 다른 레이싱화":null);inputs.push(i);
+        i.onchange=()=>{draft.brands=i.checked?[...new Set(draft.brands.concat(k))]:draft.brands.filter(x=>x!==k);sync();upd();};g.append(l);});
+      toggleAll.onclick=()=>{draft.brands=draft.brands.length===all.length?[]:all.slice();inputs.forEach(i=>i.checked=draft.brands.includes(i.value));sync();upd();};
+      sync();p.append(toggleAll,g);
+      valid=()=>draft.brands.length>0;
+    }
+    const nav=el("div","nav");
+    if(step>0){const b=el("button","big back","이전");b.type="button";b.onclick=()=>{step--;drawSheet();};nav.append(b);}
+    else if(state.setup){const b=el("button","big back","닫기");b.type="button";b.onclick=closeSheet;nav.append(b);}
+    const next=el("button","big primary",step<2?"다음":"이 조건으로 보기");next.type="button";
+    next.onclick=()=>{if(!valid())return;if(step<2){step++;drawSheet();}else{state.setup=draft;store("rib-setup",draft);closeSheet();render();fetchData();}};
+    nav.append(next);p.append(nav);
+    function upd(){next.disabled=!valid();}
+    upd();
+    p.scrollTop=0;
+    const first=p.querySelector("input,button");if(first)first.focus({preventScroll:true});
+  }
+  function openSheet(){
+    lastFocus=document.activeElement;
+    draft=JSON.parse(JSON.stringify(state.setup||DEFAULT_SETUP));step=0;
+    $("sheet").hidden=false;document.body.style.overflow="hidden";drawSheet();
+  }
+  function closeSheet(){$("sheet").hidden=true;document.body.style.overflow="";if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+  $("sheet").addEventListener("keydown",e=>{if(e.key==="Escape"&&state.setup)closeSheet();});
+
+  $("openSetup").onclick=openSheet;
   $("favOnly").onclick=()=>{state.fav=!state.fav;save();render();};
   $("showHidden").onchange=e=>{state.showHidden=e.target.checked;save();render();};
   $("refresh").onclick=fetchData;
-  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")fetchData();});
+  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&$("sheet").hidden)fetchData();});
   render();fetchData();
+  if(!state.setup)openSheet();
   if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 })();
 </script>
