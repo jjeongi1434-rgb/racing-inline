@@ -1110,37 +1110,54 @@
       "url": "https://m.cafe.daum.net/inline4989/Lev4/29418"
     },
     {
+      "brand": "시티런",
+      "found": "2026-12-14T19:25:00+09:00",
       "id": "daangn-tp7ma3uv2bpz",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/f68c8319-b3a2-4e46-b453-1d2525192216.webp?f=webp&q=95&s=300x300&service=webapp&t=crop",
+      "note": "5회 미만 사용이지만 넘어져 스크래치, 한쪽 살짝 까짐 — 제외",
+      "price": 200000,
       "site": "당근",
-      "title": "챔피언 레이싱 인라인 스케이트 225",
-      "url": "https://www.daangn.com/kr/buy-sell/x-tp7ma3uv2bpz/",
       "size": "225",
       "sizes": [
         225
       ],
-      "price": 200000,
-      "brand": "시티런",
       "status": "bad",
-      "note": "5회 미만 사용이지만 넘어져 스크래치, 한쪽 살짝 까짐 — 제외",
-      "found": "2026-12-14T19:25:00+09:00",
-      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/f68c8319-b3a2-4e46-b453-1d2525192216.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
+      "title": "챔피언 레이싱 인라인 스케이트 225",
+      "url": "https://www.daangn.com/kr/buy-sell/x-tp7ma3uv2bpz/"
     },
     {
+      "brand": "파워슬라이드",
+      "found": "2026-12-14T19:25:00+09:00",
       "id": "daangn-7x9cfjxx1apk",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202606/224a2500dce4b60fb089d61e95f16de3ab09329c1380d57752816d03b17f2935_0.webp?f=webp&q=95&s=300x300&service=webapp&t=crop",
+      "note": "선수용 세트(백팩·보호대·휠 공구 포함), 상태 언급 없음 — 기존 글(upgwneo6c88x)과 같은 매물 재등록으로 보임",
+      "price": 140000,
       "site": "당근",
-      "title": "선수용 파워슬라이드 인라인 스케이트 세트 급처분",
-      "url": "https://www.daangn.com/kr/buy-sell/x-7x9cfjxx1apk/",
       "size": "250~255",
       "sizes": [
         250
       ],
-      "price": 140000,
-      "brand": "파워슬라이드",
       "status": "unknown",
-      "note": "선수용 세트(백팩·보호대·휠 공구 포함), 상태 언급 없음 — 기존 글(upgwneo6c88x)과 같은 매물 재등록으로 보임",
-      "found": "2026-12-14T19:25:00+09:00",
-      "image": "https://img.kr.gcp-karroter.net/origin/article/202606/224a2500dce4b60fb089d61e95f16de3ab09329c1380d57752816d03b17f2935_0.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
+      "title": "선수용 파워슬라이드 인라인 스케이트 세트 급처분",
+      "url": "https://www.daangn.com/kr/buy-sell/x-7x9cfjxx1apk/"
+    },
+    {
+      "brand": "브랜드 미표기",
+      "found": "2026-12-15T12:15:00+09:00",
+      "id": "cafe-BrB2-27407",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/ee2eefa278f4c49a5a7c27dc55789b2e4f87bf47",
+      "note": "레이싱-스케이트 세트 게시판, 제목만 확인(본문 회원 전용) — 상태·가격은 직접 확인 필요",
+      "posted": "2026-12-15",
+      "price": null,
+      "site": "인라인파크",
+      "size": "210",
+      "sizes": [
+        210
+      ],
+      "status": "cafe",
+      "title": "210 레이싱 풀 세트",
+      "url": "https://m.cafe.daum.net/inline4989/BrB2/27407"
     }
   ],
-  "updated": "2026-12-15T10:13:00+09:00"
+  "updated": "2026-12-15T12:15:00+09:00"
 }
