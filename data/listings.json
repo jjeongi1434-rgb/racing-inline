@@ -118,23 +118,6 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%86%94%EB%B2%A0%EC%9D%B8-%EC%9D%B8%EB%9D%BC%EC%9D%B8225-49wems3v3whv/"
     },
     {
-      "brand": "스케이팅스타트 (지정 브랜드 아님)",
-      "found": "2026-11-14T16:40:00+09:00",
-      "id": "daangn-843f8iui5tu9",
-      "image": "https://img.kr.gcp-karroter.net/origin/article/202610/1791894855098369db07a5cbcac95132a5adb243b7dee99e7408b8e5dfcd966cad2fbe913d3270.webp?f=webp&q=90&s=300x300&t=crop",
-      "note": "[12/14 가격 30만→28.5만] 올해 5월 구입, 10회 미만, 박스 풀구성",
-      "prevPrice": 430000,
-      "price": 285000,
-      "site": "당근",
-      "size": "225",
-      "sizes": [
-        225
-      ],
-      "status": "good",
-      "title": "SKATING START 레이싱 인라인 스케이트 225",
-      "url": "https://www.daangn.com/kr/buy-sell/skating-start-%EB%A0%88%EC%9D%B4%EC%8B%B1-%EC%9D%B8%EB%9D%BC%EC%9D%B8-%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%8A%B8-225-210%EB%B6%80%ED%84%B0-%EC%B0%A9%EC%9A%A9-%EA%B0%80%EB%8A%A5-843f8iui5tu9/"
-    },
-    {
       "brand": "시티런",
       "found": "2026-11-14T16:40:00+09:00",
       "id": "daangn-f6i2jx1nu5cx",
@@ -1157,7 +1140,159 @@
       "status": "cafe",
       "title": "210 레이싱 풀 세트",
       "url": "https://m.cafe.daum.net/inline4989/BrB2/27407"
+    },
+    {
+      "brand": "챔피온",
+      "found": "2026-12-19T20:38:00+09:00",
+      "id": "daangn-pdq5wromd7rq",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/b69b902c-7ae1-4769-9f3f-ba6437f032f5.webp?f=webp&q=95&s=300x300&service=webapp&t=crop",
+      "note": "카본 부츠, 스피드용. 상태 언급 없음",
+      "price": 52000,
+      "site": "당근",
+      "size": "205",
+      "sizes": [
+        205
+      ],
+      "status": "unknown",
+      "title": "챔피온 부츠 인라인 스케이트 블랙 205mm",
+      "url": "https://www.daangn.com/kr/buy-sell/x-pdq5wromd7rq/"
+    },
+    {
+      "brand": "본트",
+      "found": "2026-12-19T20:38:00+09:00",
+      "id": "daangn-pbx66su4s93q",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/17e55786-9cb6-41b3-877e-ba9ccb192087.webp?f=webp&q=95&s=300x300&service=webapp&t=crop",
+      "note": "카본 성형 부츠+핑크 프레임, 가방 포함. 상태 언급 없음",
+      "price": 60000,
+      "site": "당근",
+      "size": "210~220",
+      "sizes": [
+        210,
+        215,
+        220
+      ],
+      "status": "unknown",
+      "title": "Bont 인라인 스케이트 카본210-220",
+      "url": "https://www.daangn.com/kr/buy-sell/x-pbx66su4s93q/"
+    },
+    {
+      "brand": "챔피온",
+      "found": "2026-12-19T20:38:00+09:00",
+      "id": "daangn-qckkektfn3n1",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/17976341152307fd1ee2500d8748b7214df2f7dc4e36bc2dc1437bc104a224d392e2805d8ffee0.webp?f=webp&q=95&s=300x300&service=webapp&t=crop",
+      "note": "까짐·사용감 조금 있다고 명시, 오래 보관",
+      "price": 150000,
+      "site": "당근",
+      "size": "235",
+      "sizes": [
+        235
+      ],
+      "status": "bad",
+      "title": "선수용 인라인 (챔피온, 챔피언, 본트)",
+      "url": "https://www.daangn.com/kr/buy-sell/x-qckkektfn3n1/"
+    },
+    {
+      "brand": "S부츠",
+      "found": "2026-12-19T20:38:00+09:00",
+      "id": "cafe-BrB2-27375",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/5eabbcb2d57ff2347074b6eeabd21822c07a2671",
+      "note": "제목만 확인, 상태는 직접 확인 필요 (가격내림 재게시)",
+      "posted": "26.10.08",
+      "price": null,
+      "site": "인라인파크",
+      "size": "205",
+      "sizes": [
+        205
+      ],
+      "status": "cafe",
+      "title": "S 스케이트 세트 판매합니다![가격내림]",
+      "url": "https://m.cafe.daum.net/inline4989/BrB2/27375"
+    },
+    {
+      "brand": "시티런",
+      "found": "2026-12-19T20:38:00+09:00",
+      "id": "cafe-Lev4-29424",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/c4a75ed9d7673fb6c5a53d043c28f7a2c805a16b",
+      "note": "제목만 확인, 상태는 직접 확인 필요",
+      "posted": "26.12.19",
+      "price": null,
+      "site": "인라인파크",
+      "size": "245",
+      "sizes": [
+        245
+      ],
+      "status": "cafe",
+      "title": "시티런 레이싱인라인 엘리트프로 245mm",
+      "url": "https://m.cafe.daum.net/inline4989/Lev4/29424"
+    },
+    {
+      "brand": "스케이팅스타트",
+      "found": "2026-12-19T20:38:00+09:00",
+      "id": "cafe-Lev4-29423",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/ad26aaa40f6b2f91c67aad76d3777c38ea98c9aa",
+      "note": "제목만 확인, 상태는 직접 확인 필요",
+      "posted": "26.12.17",
+      "price": null,
+      "site": "인라인파크",
+      "size": "220",
+      "sizes": [
+        220
+      ],
+      "status": "cafe",
+      "title": "스케이팅스타트부츠 220mm",
+      "url": "https://m.cafe.daum.net/inline4989/Lev4/29423"
+    },
+    {
+      "brand": "스케이팅스타트",
+      "found": "2026-12-19T20:38:00+09:00",
+      "id": "cafe-Lev4-29422",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/e1daa63909db7bef883b9183126429412a2d6bf9",
+      "note": "제목만 확인, 상태는 직접 확인 필요",
+      "posted": "26.12.17",
+      "price": null,
+      "site": "인라인파크",
+      "size": "215",
+      "sizes": [
+        215
+      ],
+      "status": "cafe",
+      "title": "스케이팅스타트 215mm",
+      "url": "https://m.cafe.daum.net/inline4989/Lev4/29422"
+    },
+    {
+      "brand": "스케이팅스타트",
+      "found": "2026-12-19T20:38:00+09:00",
+      "id": "cafe-Lev4-29421",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/f465ae88f00ffaeff2b723ca4b8e60f2c28483b8_re_1797484684841",
+      "note": "제목만 확인, 상태는 직접 확인 필요",
+      "posted": "26.12.17",
+      "price": null,
+      "site": "인라인파크",
+      "size": "205",
+      "sizes": [
+        205
+      ],
+      "status": "cafe",
+      "title": "스케이팅스타트부츠 205mm",
+      "url": "https://m.cafe.daum.net/inline4989/Lev4/29421"
+    },
+    {
+      "brand": "스케이팅스타트",
+      "found": "2026-12-19T20:38:00+09:00",
+      "id": "cafe-Lev4-29420",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/c43389d873225bba4dc193d51643deb6bf280e57",
+      "note": "제목만 확인, 상태는 직접 확인 필요",
+      "posted": "26.12.17",
+      "price": null,
+      "site": "인라인파크",
+      "size": "215",
+      "sizes": [
+        215
+      ],
+      "status": "cafe",
+      "title": "스케이팅스타트 부츠 215mm",
+      "url": "https://m.cafe.daum.net/inline4989/Lev4/29420"
     }
   ],
-  "updated": "2026-12-15T14:13:00+09:00"
+  "updated": "2026-12-19T20:24:00+09:00"
 }
