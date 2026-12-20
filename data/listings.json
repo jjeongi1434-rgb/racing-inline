@@ -1325,7 +1325,43 @@
       "posted": "26.12.19",
       "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/567e7db472b924c1c97b909a4c893bbe4a3fae44",
       "found": "2026-12-20T08:13:12+09:00"
+    },
+    {
+      "id": "daangn-zwfroztg5z1x",
+      "site": "당근",
+      "title": "베비카 인라인 스케이트 블랙 165/195mm",
+      "url": "https://www.daangn.com/kr/buy-sell/x-zwfroztg5z1x/",
+      "size": "230~240",
+      "sizes": [
+        230,
+        235,
+        240
+      ],
+      "price": 180000,
+      "brand": "베비카",
+      "status": "good",
+      "note": "실사용 5회 정도, 165/195 마운트 레이싱 부츠 세트. 55~60만원에 구매했다고 함. 착용 후 구매 가능",
+      "found": "2026-12-20T16:14:00+09:00",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/6bd247dc-50a5-4d44-82ff-f70193cdf57a.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
+    },
+    {
+      "id": "daangn-p6eei2fdet9d",
+      "site": "당근",
+      "title": "인라인버스 블루 인라인스케이트",
+      "url": "https://www.daangn.com/kr/buy-sell/x-p6eei2fdet9d/",
+      "size": "230~240",
+      "sizes": [
+        230,
+        235,
+        240
+      ],
+      "price": 180000,
+      "brand": "인라인버스",
+      "status": "bad",
+      "note": "안쪽이 많이 까졌다고 명시(10번 이내 사용)",
+      "found": "2026-12-20T16:14:00+09:00",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/dd879f5d-6a18-4369-81df-ab64d13e89e7.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
     }
   ],
-  "updated": "2026-12-20T14:13:08+09:00"
+  "updated": "2026-12-20T16:14:00+09:00"
 }
