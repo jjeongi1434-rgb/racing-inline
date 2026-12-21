@@ -1355,7 +1355,7 @@
       "sizes": [
         230
       ],
-      "price": 80000,
+      "price": 70000,
       "brand": "시티런",
       "status": "good",
       "note": "사용감 있지만 상태 괜찮다고 함. 사진상 시티런 챔피언 레이싱 부츠+시티런 4륜 프레임",
@@ -1363,5 +1363,5 @@
       "image": "https://img.kr.gcp-karroter.net/origin/article/202612/8f84d98c-c53f-417a-814f-2016a2455d11.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
     }
   ],
-  "updated": "2026-12-21T12:12:59+09:00"
+  "updated": "2026-12-21T14:13:46+09:00"
 }
