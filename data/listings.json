@@ -1420,13 +1420,29 @@
       "sizes": [
         205
       ],
-      "price": 200000,
+      "price": 220000,
       "brand": "솔베인",
       "status": "good",
       "note": "몇 번 안 신어 최상급이라고 함. 카본·3륜 레이싱용. 브랜드는 사진 속 바퀴의 SOLVEIN 표기로 추정",
       "found": "2026-12-24T12:13:34+09:00",
       "image": "https://img.kr.gcp-karroter.net/origin/article/202612/3e840358-3678-483f-a0f5-6ec7fd61261f.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
+    },
+    {
+      "id": "daangn-dnuo5z224pcv",
+      "site": "당근",
+      "title": "주니어 스피드 인라인 스케이트 220mm (카본 부츠 / 솔베인 3륜 프레임·90mm 휠)",
+      "url": "https://www.daangn.com/kr/buy-sell/x-dnuo5z224pcv/",
+      "size": "220",
+      "sizes": [
+        220
+      ],
+      "price": 150000,
+      "brand": "솔베인",
+      "status": "good",
+      "note": "사용감·외관 스크래치·오염·휠 변색 있으나 기능과 상태는 좋다고 함. 카본 부츠, 3륜 프레임, 가방 포함",
+      "found": "2026-12-24T14:14:12+09:00",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/a9c47f5b-5b96-40fb-a879-3c45ab33509a.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
     }
   ],
-  "updated": "2026-12-24T12:13:34+09:00"
+  "updated": "2026-12-24T14:14:12+09:00"
 }
