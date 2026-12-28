@@ -1542,7 +1542,24 @@
       "posted": "26.12.24",
       "found": "2026-12-28T14:48:27+09:00",
       "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/fbdbd4eb61870a77248e4c33ab0c3312e62f9208"
+    },
+    {
+      "id": "daangn-qga8kwg7tfp4",
+      "site": "당근",
+      "title": "드림 레이싱 인라인 스케이트 화이트 230",
+      "url": "https://www.daangn.com/kr/buy-sell/x-qga8kwg7tfp4/",
+      "size": "230",
+      "sizes": [
+        230
+      ],
+      "price": 100000,
+      "brand": "드림",
+      "status": "bad",
+      "note": "예약중. 6개월 강습용으로 타서 사용감 있음, 기능은 문제없다고 함. 가방 포함",
+      "state": "예약중",
+      "found": "2026-12-28T20:47:24+09:00",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/e978d6ff-fc3d-4903-8f4d-8464f1ca44df.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
     }
   ],
-  "updated": "2026-12-28T14:48:27+09:00"
+  "updated": "2026-12-28T20:47:24+09:00"
 }
