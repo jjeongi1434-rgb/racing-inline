@@ -225,7 +225,7 @@
       "image": "https://img2.joongna.com/media/original/2026/04/23/17769414299713z8_aSeaq.jpg?impolicy=resizeWatermark3&ftext=%EC%83%88%EC%82%A5%EC%9E%A5%ED%84%B0",
       "note": "사용감 조금, 상태 양호, 이니셜 있음",
       "prevPrice": 350000,
-      "price": 250000,
+      "price": 225000,
       "site": "중고나라",
       "size": "225",
       "sizes": [
@@ -1032,7 +1032,7 @@
       "id": "daangn-h3pn9649pxqw",
       "image": "https://img.kr.gcp-karroter.net/origin/article/202612/e3a53351-b3bd-4375-987e-050e4bc2fb96.webp?f=webp&q=95&s=300x300&service=webapp&t=crop",
       "note": "[12/23 가격 7.3만→7만] 놀이터에서 3번 정도 탐, 상태 아주 좋음, 가방 포함. 신품가 11.8만원이라 입문형 스피드 인라인으로 보임",
-      "price": 70000,
+      "price": 82000,
       "site": "당근",
       "size": "230",
       "sizes": [
@@ -1173,7 +1173,8 @@
       ],
       "status": "bad",
       "title": "선수용 인라인 (챔피온, 챔피언, 본트)",
-      "url": "https://www.daangn.com/kr/buy-sell/x-qckkektfn3n1/"
+      "url": "https://www.daangn.com/kr/buy-sell/x-qckkektfn3n1/",
+      "state": "예약중"
     },
     {
       "brand": "S부츠",
@@ -1347,22 +1348,6 @@
       "url": "https://www.daangn.com/kr/buy-sell/x-p6eei2fdet9d/"
     },
     {
-      "brand": "시티런",
-      "found": "2026-12-20T18:13:00+09:00",
-      "id": "daangn-917nrjvvs1oh",
-      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/8f84d98c-c53f-417a-814f-2016a2455d11.webp?f=webp&q=95&s=300x300&service=webapp&t=crop",
-      "note": "사용감 있지만 상태 괜찮다고 함. 사진상 시티런 챔피언 레이싱 부츠+시티런 4륜 프레임",
-      "price": 67000,
-      "site": "당근",
-      "size": "230",
-      "sizes": [
-        230
-      ],
-      "status": "good",
-      "title": "챔피언시티런Champion 인라인 스케이트 오렌지 230mm",
-      "url": "https://www.daangn.com/kr/buy-sell/x-917nrjvvs1oh/"
-    },
-    {
       "id": "daangn-crr61upzp9a5",
       "site": "당근",
       "title": "본트 어린이 레이싱인라인 핑크색 220사이즈 세트 미사용제품 팔아요",
@@ -1371,7 +1356,7 @@
       "sizes": [
         220
       ],
-      "price": 220000,
+      "price": 210000,
       "brand": "본트",
       "status": "good",
       "note": "미사용 새상품이라고 함. 어린이 선수용 JET 카본부츠+100mm 프레임+MPC 84mm 휠 풀세트. 서양 족형이라 실측 205~210mm 어린이 추천",
@@ -1387,7 +1372,7 @@
       "sizes": [
         205
       ],
-      "price": 105000,
+      "price": 100000,
       "brand": "시티런",
       "status": "unknown",
       "note": "부츠+프레임+휠+보호대 구성. 상태 언급 없음, 사진·문의로 확인 필요",
@@ -1420,7 +1405,7 @@
       "sizes": [
         205
       ],
-      "price": 220000,
+      "price": 210000,
       "brand": "솔베인",
       "status": "good",
       "note": "몇 번 안 신어 최상급이라고 함. 카본·3륜 레이싱용. 브랜드는 사진 속 바퀴의 SOLVEIN 표기로 추정",
@@ -1436,13 +1421,128 @@
       "sizes": [
         220
       ],
-      "price": 150000,
+      "price": 130000,
       "brand": "솔베인",
       "status": "good",
       "note": "사용감·외관 스크래치·오염·휠 변색 있으나 기능과 상태는 좋다고 함. 카본 부츠, 3륜 프레임, 가방 포함",
       "found": "2026-12-24T14:14:12+09:00",
       "image": "https://img.kr.gcp-karroter.net/origin/article/202612/a9c47f5b-5b96-40fb-a879-3c45ab33509a.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
+    },
+    {
+      "id": "daangn-o72b3fsxtzw1",
+      "site": "당근",
+      "title": "시티런 챔피언 카본 스피드 인라인 235mm + 가방 + 보호대 일괄",
+      "url": "https://www.daangn.com/kr/buy-sell/x-o72b3fsxtzw1/",
+      "size": "235",
+      "sizes": [
+        235
+      ],
+      "price": 150000,
+      "brand": "시티런",
+      "status": "good",
+      "note": "사용감 있으나 주행·버클 정상이라고 함. 휠은 교체하며 타서 색이 섞여 있음. 4x100mm, 165·195 겸용, 가방·보호대 포함",
+      "found": "2026-12-28T14:48:27+09:00",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/9c3b0a6a-3e2c-45fa-8bb7-3687cf6d9d59.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
+    },
+    {
+      "id": "daangn-43m2cv1kpfwv",
+      "site": "당근",
+      "title": "시티런 챔피언 인라인 스케이트 화이트 21.5cm",
+      "url": "https://www.daangn.com/kr/buy-sell/x-43m2cv1kpfwv/",
+      "size": "215",
+      "sizes": [
+        215
+      ],
+      "price": 100000,
+      "brand": "시티런",
+      "status": "unknown",
+      "note": "상태 언급 없음. 사진상 챔피언 레이싱 부츠+4륜 프레임, 사용 흔적 있어 보임",
+      "found": "2026-12-28T14:48:27+09:00",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/1798269179460fb8f4792717a6493e35e09eeeae4144738ad864332a40e4492d1a342eeadc6b00.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
+    },
+    {
+      "id": "daangn-prwbst8vugfg",
+      "site": "당근",
+      "title": "센텀 레이싱 인라인 부츠 블랙 215mm 풀세트",
+      "url": "https://www.daangn.com/kr/buy-sell/x-prwbst8vugfg/",
+      "size": "215",
+      "sizes": [
+        215
+      ],
+      "price": 325000,
+      "brand": "센텀",
+      "status": "unknown",
+      "note": "부츠 상태 언급 없음. 이즈코리아 프레임은 새 제품, 바퀴 2세트(두 번 탄 것+새것). 부츠만은 8만원으로 적혀 있음",
+      "found": "2026-12-28T14:48:27+09:00",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/8d86b677-744d-4052-a7e8-4123483fc907.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
+    },
+    {
+      "id": "daangn-43rdayzg7v6y",
+      "site": "당근",
+      "title": "Bont Jet 인라인 레이싱 부츠 화이트/실버 33사이즈(211mm)",
+      "url": "https://www.daangn.com/kr/buy-sell/x-43rdayzg7v6y/",
+      "size": "33 (211mm)",
+      "sizes": [
+        210
+      ],
+      "price": 120000,
+      "brand": "본트",
+      "status": "unknown",
+      "note": "상태 언급 없음. 어린이 레이싱 입문용, 프레임·휠 없이 부츠만",
+      "found": "2026-12-28T14:48:27+09:00",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/179825904528100f042693c6980173813ff019e6c97bbbd640e981cabc67fa259b61df93b54f10.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
+    },
+    {
+      "id": "cafe-BrB2-27413",
+      "site": "인라인파크",
+      "title": "시티런 210택포 7만5천원",
+      "url": "https://m.cafe.daum.net/inline4989/BrB2/27413",
+      "size": "210",
+      "sizes": [
+        210
+      ],
+      "price": 75000,
+      "brand": "시티런",
+      "status": "cafe",
+      "note": "제목만 확인, 상태는 직접 확인 필요",
+      "posted": "26.12.27",
+      "found": "2026-12-28T14:48:27+09:00",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/578a47f4c138a3ce306225ff96fadb7063089b0f"
+    },
+    {
+      "id": "cafe-BrB2-27412",
+      "site": "인라인파크",
+      "title": "250m 세트 판매 합니다.",
+      "url": "https://m.cafe.daum.net/inline4989/BrB2/27412",
+      "size": "250",
+      "sizes": [
+        250
+      ],
+      "price": null,
+      "brand": "브랜드 미표기",
+      "status": "cafe",
+      "note": "제목만 확인, 상태는 직접 확인 필요",
+      "posted": "26.12.26",
+      "found": "2026-12-28T14:48:27+09:00",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/a186d1892f9af0f71e8dca0adacc2ebd9efb8d8f"
+    },
+    {
+      "id": "cafe-BrB2-27411",
+      "site": "인라인파크",
+      "title": "시티런 레이싱 인라인스케이트 화이트 235",
+      "url": "https://m.cafe.daum.net/inline4989/BrB2/27411",
+      "size": "235",
+      "sizes": [
+        235
+      ],
+      "price": null,
+      "brand": "시티런",
+      "status": "cafe",
+      "note": "제목만 확인, 상태는 직접 확인 필요",
+      "posted": "26.12.24",
+      "found": "2026-12-28T14:48:27+09:00",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/fbdbd4eb61870a77248e4c33ab0c3312e62f9208"
     }
   ],
-  "updated": "2026-12-24T16:13:21+09:00"
+  "updated": "2026-12-28T14:48:27+09:00"
 }
