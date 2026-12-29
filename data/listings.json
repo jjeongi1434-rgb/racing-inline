@@ -1356,7 +1356,7 @@
       "sizes": [
         220
       ],
-      "price": 210000,
+      "price": 200000,
       "brand": "본트",
       "status": "good",
       "note": "미사용 새상품이라고 함. 어린이 선수용 JET 카본부츠+100mm 프레임+MPC 84mm 휠 풀세트. 서양 족형이라 실측 205~210mm 어린이 추천",
@@ -1559,7 +1559,57 @@
       "state": "예약중",
       "found": "2026-12-28T20:47:24+09:00",
       "image": "https://img.kr.gcp-karroter.net/origin/article/202612/e978d6ff-fc3d-4903-8f4d-8464f1ca44df.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
+    },
+    {
+      "id": "daangn-upfgzio6yf2h",
+      "site": "당근",
+      "title": "롤러블레이드 로드러너 레이싱 인라인 스케이트 250",
+      "url": "https://www.daangn.com/kr/buy-sell/x-upfgzio6yf2h/",
+      "size": "250",
+      "sizes": [
+        250
+      ],
+      "price": 210000,
+      "brand": "롤러블레이드",
+      "status": "good",
+      "note": "부츠 사용감 있음, 버클은 새것으로 교체. 쉥켈 아마데우스 프레임+하이퍼 84mm 휠(83mm 남음) 상태 양호. 칼발에 맞는 부츠라고 함",
+      "found": "2026-12-29T12:02:11+09:00",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/17984631984723471a0660225464052f82fa19e1b1cee68fb3a82d6f6daa44a44d4df686ad6590.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
+    },
+    {
+      "id": "daangn-88fbispm1hr5",
+      "site": "당근",
+      "title": "스피드 인라인 스케이트 (새상품)",
+      "url": "https://www.daangn.com/kr/buy-sell/x-88fbispm1hr5/",
+      "size": "32 (약 200~205 추정)",
+      "sizes": [
+        200,
+        205
+      ],
+      "price": 60000,
+      "brand": "Pulley rabbit",
+      "status": "good",
+      "note": "새상품, 사용하지 못했다고 함. 발목 없는 선수용 4륜, 중급 정도. 표기는 32사이즈뿐이라 mm는 추정, 구매 전 확인 필요",
+      "found": "2026-12-29T12:02:11+09:00",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202508/1755873730972efbe4773e29ab2d2858905bce833a8f3e4bf5811a680645fb5cb505a48552e3a0.jpg?f=webp&q=95&s=300x300&service=webapp&t=crop"
+    },
+    {
+      "id": "cafe-BrB2-27414",
+      "site": "인라인파크",
+      "title": "솔베인 225 1004 90",
+      "url": "https://m.cafe.daum.net/inline4989/BrB2/27414",
+      "size": "225",
+      "sizes": [
+        225
+      ],
+      "price": null,
+      "brand": "솔베인",
+      "status": "cafe",
+      "note": "제목만 확인, 상태는 직접 확인 필요",
+      "posted": "26.12.28",
+      "found": "2026-12-29T12:02:11+09:00",
+      "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/3410e2423c0b00cc88c8c952bae08aad714bb199"
     }
   ],
-  "updated": "2026-12-28T20:47:24+09:00"
+  "updated": "2026-12-29T12:02:11+09:00"
 }
