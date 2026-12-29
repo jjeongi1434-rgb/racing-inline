@@ -1160,23 +1160,6 @@
       "url": "https://www.daangn.com/kr/buy-sell/x-pbx66su4s93q/"
     },
     {
-      "brand": "챔피온",
-      "found": "2026-12-19T20:38:00+09:00",
-      "id": "daangn-qckkektfn3n1",
-      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/17976341152307fd1ee2500d8748b7214df2f7dc4e36bc2dc1437bc104a224d392e2805d8ffee0.webp?f=webp&q=95&s=300x300&service=webapp&t=crop",
-      "note": "[12/23 가격 14만→13만] 까짐·사용감 조금 있다고 명시, 오래 보관",
-      "price": 130000,
-      "site": "당근",
-      "size": "235",
-      "sizes": [
-        235
-      ],
-      "status": "bad",
-      "title": "선수용 인라인 (챔피온, 챔피언, 본트)",
-      "url": "https://www.daangn.com/kr/buy-sell/x-qckkektfn3n1/",
-      "state": "예약중"
-    },
-    {
       "brand": "S부츠",
       "found": "2026-12-19T20:38:00+09:00",
       "id": "cafe-BrB2-27375",
@@ -1609,7 +1592,23 @@
       "posted": "26.12.28",
       "found": "2026-12-29T12:02:11+09:00",
       "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/3410e2423c0b00cc88c8c952bae08aad714bb199"
+    },
+    {
+      "id": "daangn-kimdv9qsu9fk",
+      "site": "당근",
+      "title": "솔베인 드림플러스 레이싱 인라인 스케이트 215mm",
+      "url": "https://www.daangn.com/kr/buy-sell/x-kimdv9qsu9fk/",
+      "size": "215",
+      "sizes": [
+        215
+      ],
+      "price": 200000,
+      "brand": "솔베인",
+      "status": "good",
+      "note": "약간의 긁힘 있으나 전반적으로 상태 좋다고 함. 솔베인 기본 프레임/휠, 가방 포함. 바로구매 시 환불 불가",
+      "found": "2026-12-29T20:57:07+09:00",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/c2efe378-635e-4c9f-8dbf-73a018e8f99f.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
     }
   ],
-  "updated": "2026-12-29T14:14:19+09:00"
+  "updated": "2026-12-29T20:57:07+09:00"
 }
