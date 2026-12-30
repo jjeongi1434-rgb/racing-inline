@@ -1436,7 +1436,7 @@
       "sizes": [
         215
       ],
-      "price": 325000,
+      "price": 309000,
       "brand": "센텀",
       "status": "unknown",
       "note": "부츠 상태 언급 없음. 이즈코리아 프레임은 새 제품, 바퀴 2세트(두 번 탄 것+새것). 부츠만은 8만원으로 적혀 있음",
@@ -1519,7 +1519,7 @@
       "sizes": [
         250
       ],
-      "price": 210000,
+      "price": 200000,
       "brand": "롤러블레이드",
       "status": "good",
       "note": "부츠 사용감 있음, 버클은 새것으로 교체. 쉥켈 아마데우스 프레임+하이퍼 84mm 휠(83mm 남음) 상태 양호. 칼발에 맞는 부츠라고 함",
@@ -1750,5 +1750,5 @@
       "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/52b64b4173b3d2db327dd17804f8c55a80f0b313"
     }
   ],
-  "updated": "2026-12-30T16:12:00+09:00"
+  "updated": "2026-12-31T08:54:33+09:00"
 }
