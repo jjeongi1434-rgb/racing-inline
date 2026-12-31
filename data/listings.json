@@ -1016,7 +1016,7 @@
       "id": "daangn-h3pn9649pxqw",
       "image": "https://img.kr.gcp-karroter.net/origin/article/202612/e3a53351-b3bd-4375-987e-050e4bc2fb96.webp?f=webp&q=95&s=300x300&service=webapp&t=crop",
       "note": "[12/23 가격 7.3만→7만] 놀이터에서 3번 정도 탐, 상태 아주 좋음, 가방 포함. 신품가 11.8만원이라 입문형 스피드 인라인으로 보임",
-      "price": 82000,
+      "price": 80000,
       "site": "당근",
       "size": "230",
       "sizes": [
@@ -1748,7 +1748,23 @@
       "posted": "26.12.30",
       "found": "2026-12-30T16:12:00+09:00",
       "image": "https://img1.kakaocdn.net/thumb/C300x300/?fname=https://t1.daumcdn.net/cafeattach/JBrg/52b64b4173b3d2db327dd17804f8c55a80f0b313"
+    },
+    {
+      "id": "daangn-8nw87izyrt5z",
+      "site": "당근",
+      "title": "NL 인라인 스케이트 32 사이즈",
+      "url": "https://www.daangn.com/kr/buy-sell/x-8nw87izyrt5z/",
+      "size": "32 (약 200mm)",
+      "sizes": [
+        200
+      ],
+      "price": 100000,
+      "brand": "NL",
+      "status": "unknown",
+      "note": "스피드 인라인, 4x90mm 휠, 원하면 가방 포함. 상태 언급 없음 — 사진 확인 필요",
+      "found": "2026-12-31T12:15:00+09:00",
+      "image": "https://img.kr.gcp-karroter.net/origin/article/202612/1798679406773addb0d695a861792093bc29a9e523a025f5c8540a415555a35f2be0b4b0a36050.webp?f=webp&q=95&s=300x300&service=webapp&t=crop"
     }
   ],
-  "updated": "2026-12-31T10:13:21+09:00"
+  "updated": "2026-12-31T12:15:00+09:00"
 }
